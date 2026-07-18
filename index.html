@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MACO — Creative Direction</title>
+
+<!-- Tipografía: serif elegante para títulos, similar a la referencia -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bitcount+Prop+Double+Ink:wght@100..900&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="hero">
+
+    <!--
+      HERO BACKGROUND (GIF)
+      Reemplaza el src de abajo por tu link de Cloudinary.
+      Dimensiones originales del gif: 2560 x 1440
+    -->
+    <img
+      class="hero__bg"
+      src="MEJOR.gif"
+      alt=""
+      aria-hidden="true"
+    >
+
+    <!-- Sombra / gradiente semitransparente sobre el gif -->
+    <div class="hero__shadow" aria-hidden="true"></div>
+
+    <!-- Navbar transparente, superpuesta al hero -->
+    <header class="navbar">
+      <a href="#" class="navbar__logo">MAÇO</a>
+
+      <nav class="navbar__nav" id="primary-nav">
+        <a href="#" class="navbar__link">About US</a>
+        <a href="#" class="navbar__link">Insights</a>
+      </nav>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <!-- Contenido central del hero -->
+    <div class="hero__content">
+      <h1 class="hero__title">CREATIVE DIRECTION</h1>
+      <button class="hero__cta">More</button>
+    </div>
+
+  </section>
+
+  <!-- Tira inferior con carrusel infinito -->
+  <div class="ticker">
+    <div class="ticker__track">
+      <div class="ticker__group">
+        <span class="ticker__item">Content Production</span>
+        <span class="ticker__divider">|</span>
+        <span class="ticker__item">Social Media Strategy</span>
+        <span class="ticker__divider">|</span>
+        <span class="ticker__item">Performance Marketing</span>
+        <span class="ticker__divider">|</span>
+      </div>
+      <div class="ticker__group" aria-hidden="true">
+        <span class="ticker__item">Content Production</span>
+        <span class="ticker__divider">|</span>
+        <span class="ticker__item">Social Media Strategy</span>
+        <span class="ticker__divider">|</span>
+        <span class="ticker__item">Performance Marketing</span>
+        <span class="ticker__divider">|</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
